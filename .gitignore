@@ -1,0 +1,13 @@
+backend-rust/.env
+backend-rust/target/
+backend-rust/lihua.db
+frontend/node_modules/
+
+.env
+**/.env
+
+.env
+**/.env
+node_modules/
+target/
+*.db
